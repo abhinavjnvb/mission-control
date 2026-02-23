@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[76414,["/_next/static/chunks/6548eb1c6f22915d.js","/_next/static/chunks/2b1cd137bbd652c9.js","/_next/static/chunks/a2eeeb3273f13fb2.js"],"KanbanBoard"]
+3:I[36700,["/_next/static/chunks/fc9e9d174b1eed86.js","/_next/static/chunks/56d59bd9b7111286.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"2DhldR0tn66UB47kLqW73","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"p-8","children":[["$","header",null,{"className":"mb-8 flex items-center justify-between","children":[["$","div",null,{"children":[["$","h2",null,{"className":"text-3xl font-bold text-slate-100","children":"Task Board"}],["$","p",null,{"className":"text-slate-400 mt-2","children":"Manage work across your team"}]]}],["$","button",null,{"className":"bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-medium px-4 py-2 rounded-lg transition-colors","children":"+ New Task"}]]}],["$","$L2",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2b1cd137bbd652c9.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/a2eeeb3273f13fb2.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null

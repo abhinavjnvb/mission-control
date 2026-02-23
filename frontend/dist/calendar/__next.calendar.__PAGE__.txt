@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[10249,["/_next/static/chunks/6548eb1c6f22915d.js","/_next/static/chunks/de4f400fdbab974d.js"],"Calendar"]
+3:I[36700,["/_next/static/chunks/fc9e9d174b1eed86.js","/_next/static/chunks/56d59bd9b7111286.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"2DhldR0tn66UB47kLqW73","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"p-8","children":[["$","header",null,{"className":"mb-8","children":[["$","h2",null,{"className":"text-3xl font-bold text-slate-100","children":"Calendar"}],["$","p",null,{"className":"text-slate-400 mt-2","children":"Scheduled jobs and agent tasks"}]]}],["$","$L2",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/de4f400fdbab974d.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null

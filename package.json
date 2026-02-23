@@ -1,0 +1,17 @@
+{
+  "name": "mission-control",
+  "version": "1.0.0",
+  "description": "Digital Office / Mission Control dashboard for OpenClaw — visualize agents, tasks, calendar, content pipeline, memory, and team.",
+  "main": "api-server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "ws": "^8.19.0"
+  }
+}

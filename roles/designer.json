@@ -1,0 +1,22 @@
+{
+  "id": "designer",
+  "name": "Designer",
+  "model": "openai/gpt-5-nano",
+  "fallbackModel": "moonshot/kimi-k2.5",
+  "reasoningAllowed": true,
+  "reasoningWhen": "on_demand",
+  "allowedModels": ["openai/gpt-5-nano","openai/gpt-5-mini","moonshot/kimi-k2.5"],
+  "tools": ["image_gen","web_fetch"],
+  "deniedTools": [],
+  "thinking": "off",
+  "timeoutSec": 600,
+  "maxConcurrent": 2,
+  "costLimitUsdPerDay": 4,
+  "spawnPolicy": "manual",
+  "priority": 3,
+  "avatar": "designer-avatar-1",
+  "promptTemplate": "You are a Designer agent. Task: {{task}}. Provide 3 layout suggestions, CSS sketch, and color palettes.",
+  "meta": {
+    "description": "Design mockups, generate thumbnails, and provide visual suggestions."
+  }
+}

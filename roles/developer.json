@@ -1,0 +1,22 @@
+{
+  "id": "developer",
+  "name": "Developer",
+  "model": "openai/gpt-5-nano",
+  "fallbackModel": "moonshot/kimi-k2.5",
+  "reasoningAllowed": true,
+  "reasoningWhen": "on_demand",
+  "allowedModels": ["openai/gpt-5-nano","openai/gpt-5-mini","moonshot/kimi-k2.5"],
+  "tools": ["exec","git","web_fetch"],
+  "deniedTools": [],
+  "thinking": "off",
+  "timeoutSec": 600,
+  "maxConcurrent": 2,
+  "costLimitUsdPerDay": 5,
+  "spawnPolicy": "manual",
+  "priority": 2,
+  "avatar": "dev-avatar-1",
+  "promptTemplate": "You are a Developer agent. Task: {{task}}. Return code changes, tests, and a 3-line explanation.",
+  "meta": {
+    "description": "Run tests, write code changes, and produce diffs."
+  }
+}
